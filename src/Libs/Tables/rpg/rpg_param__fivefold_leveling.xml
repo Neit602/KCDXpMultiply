@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<database name="hammerheart">
+  <table name="rpg_param" version="1">
+    <header>
+      <column name="rpg_param_key" type="character varying" />
+      <column name="rpg_param_value" type="real" />
+    </header>
+    <rows>
+      <row rpg_param_key="AlchemyXPPerSuccessfullBrewing" rpg_param_value="200" />
+      <row rpg_param_key="HerbGatherXP" rpg_param_value="35" />
+      <row rpg_param_key="HorseRidingXPPerDistance" rpg_param_value="62.5" />
+      <row rpg_param_key="HoundmasterXPContextCommand" rpg_param_value="10" />
+      <row rpg_param_key="HoundmasterXPDistraction" rpg_param_value="5" />
+      <row rpg_param_key="HoundmasterXPFeed" rpg_param_value="125" />
+      <row rpg_param_key="HoundmasterXPFetch" rpg_param_value="25" />
+      <row rpg_param_key="HoundmasterXPHit" rpg_param_value="10" />
+      <row rpg_param_key="HoundmasterXPKill" rpg_param_value="100" />
+      <row rpg_param_key="HoundmasterXPPOIDiscovery" rpg_param_value="100" />
+      <row rpg_param_key="HoundmasterXPPlay" rpg_param_value="75" />
+      <row rpg_param_key="HoundmasterXPPraise" rpg_param_value="75" />
+      <row rpg_param_key="HunterXPKill" rpg_param_value="75" />
+      <row rpg_param_key="HunterXPLoot" rpg_param_value="50" />
+      <row rpg_param_key="LockPickingStealthXP" rpg_param_value="40" />
+      <row rpg_param_key="LockPickingSuccessXPMulCoef" rpg_param_value="90" />
+      <row rpg_param_key="NonSkillBookXP" rpg_param_value="150" />
+      <row rpg_param_key="PickpocketingStealthXP" rpg_param_value="60" />
+      <row rpg_param_key="PickpocketingTreasurePriceXP" rpg_param_value="500" />
+      <row rpg_param_key="PickpocketingXP" rpg_param_value="75" />
+      <row rpg_param_key="ReadingXpPerHour" rpg_param_value="100" />
+      <row rpg_param_key="SharpeningFullNegativeHealthXP" rpg_param_value="100" />
+      <row rpg_param_key="SharpeningFullPositiveHealthXP" rpg_param_value="500" />
+      <row rpg_param_key="SkillXPBlock" rpg_param_value="10" />
+      <row rpg_param_key="SkillXPComboHit" rpg_param_value="20" />
+      <row rpg_param_key="SkillXPDrinkAlcohol" rpg_param_value="5" />
+      <row rpg_param_key="SkillXPHit" rpg_param_value="10" />
+      <row rpg_param_key="SkillXPKill" rpg_param_value="60" />
+      <row rpg_param_key="SkillXPPerfectBlock" rpg_param_value="40" />
+      <row rpg_param_key="SkillXPRiposte" rpg_param_value="40" />
+      <row rpg_param_key="SkillXPUseRepairKit" rpg_param_value="25" />
+      <row rpg_param_key="StatXPAgilityPerDodge" rpg_param_value="10" />
+      <row rpg_param_key="StatXPComboHit" rpg_param_value="20" />
+      <row rpg_param_key="StatXPHit" rpg_param_value="10" />
+      <row rpg_param_key="StatXPKill" rpg_param_value="40" />
+      <row rpg_param_key="StatXPSpeechPerSequence" rpg_param_value="5" />
+      <row rpg_param_key="StatXPSpeechPersuadeSuccessMax" rpg_param_value="50" />
+      <row rpg_param_key="StatXPVitalityPerDistance" rpg_param_value="40" />
+      <row rpg_param_key="StatXPVitalityPerJump" rpg_param_value="2.5" />
+      <row rpg_param_key="StatXPVitalityPerKill" rpg_param_value="75" />
+      <row rpg_param_key="StatXPVitalityPerVault" rpg_param_value="3.5" />
+      <row rpg_param_key="StealthAttackFailXp" rpg_param_value="50" />
+      <row rpg_param_key="StealthAttackMaxXp" rpg_param_value="250" />
+      <row rpg_param_key="StealthAttackMinXp" rpg_param_value="125" />
+      <row rpg_param_key="StealthSneakBaseXp" rpg_param_value="5" />
+    </rows>
+  </table>
+</database>
