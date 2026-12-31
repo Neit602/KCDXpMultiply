@@ -1,12 +1,12 @@
 # KCDXpMultiply: Fivefold Leveling
 
-A mod for the first **Kingdom Come: Deliverance** (made for version 1.9.7) that multiplies XP gains by 5.
+A mod for the first **Kingdom Come: Deliverance** (made for version 1.9.7) that multiplies XP gains by 20.
 
 ## What it changes
 
-- **Skills and stats:** 5x XP from combat, stealth, lockpicking, pickpocketing, alchemy, herbalism, hunting, riding, reading, drinking, repairing and the dog
-- **Stat books:** 5x XP
-- **Paid trainers:** 5x XP per lesson, same prices
+- **Skills and stats:** 20x XP from combat, stealth, lockpicking, pickpocketing, alchemy, herbalism, hunting, riding, reading, drinking, repairing and the dog
+- **Stat books:** 20x XP
+- **Paid trainers:** 20x XP per lesson, same prices
 - **Leg Day perk:** 20 strength XP per herb pick instead of 1
 
 Quest rewards are not changed.
@@ -28,7 +28,7 @@ Edit the files in `src/`, then run `python3 build.py`:
 | `src/Libs/Tables/rpg/rpg_param__fivefold_leveling.xml` | XP for skills and stats |
 | `src/Libs/Tables/rpg/document_reward__fivefold_leveling.xml` | Stat books |
 | `src/Libs/Tables/rpg/buff__fivefold_leveling.xml` | Leg Day perk (`hgs+20`) |
-| `src/Scripts/Script/Trainers.lua` | Trainers (`xp * 5`) |
+| `src/Scripts/Script/Trainers.lua` | Trainers (`xp * 20`) |
 
 ## Compatibility
 

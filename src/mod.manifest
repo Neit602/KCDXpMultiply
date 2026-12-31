@@ -3,9 +3,9 @@
   <info>
     <name>Fivefold Leveling</name>
     <modid>fivefold_leveling</modid>
-    <description>5x XP for skills and stats</description>
+    <description>20x XP for skills and stats</description>
     <author>local</author>
-    <version>1.3</version>
+    <version>1.4</version>
     <created_on>2026-12-29</created_on>
   </info>
 </kcd_mod>

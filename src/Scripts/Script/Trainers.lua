@@ -268,7 +268,7 @@ function Trainers.trainLesson (tier, price)
 	local level = Trainers.__data__.skillLevelThresholds[tier]
 	local dudeStartLevel = player.soul:GetSkillLevel(skill)
 	local xp = player.soul:GetNextLevelSkillXP(skill, level - 1)
-	player.soul:AddSkillXP(skill, xp * 5) -- fivefold_leveling
+	player.soul:AddSkillXP(skill, xp * 20) -- fivefold_leveling
 	
 	-- $$$
 	player.inventory:MoveItemOfClass(trainer.inventory:GetId(), Utils.itemIDs.money, price, true)
